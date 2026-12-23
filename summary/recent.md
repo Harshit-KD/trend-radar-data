@@ -2,19 +2,19 @@ Trend summaries for the last 6 day(s), newest first.
 
 # Trends for 2026-12-23 (UTC)
 
-1 snapshot, 03:25 to 03:25 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
+2 snapshots, 03:25 to 11:37 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
 
-Source problems: US X (trends24) US failed 1/1; US Reddit failed 1/1; EU X (trends24) ES failed 1/1; EU X (trends24) FR failed 1/1; EU X (trends24) IT failed 1/1; EU X (trends24) DE failed 1/1; EU X (trends24) GB failed 1/1; WW Reddit failed 1/1.
+Source problems: US X (trends24) US failed 2/2; US Reddit failed 2/2; EU X (trends24) ES failed 2/2; EU X (trends24) FR failed 2/2; EU X (trends24) IT failed 2/2; EU X (trends24) DE failed 2/2; EU X (trends24) GB failed 2/2; WW Reddit failed 2/2.
 
 ## Top 5: United States
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | dallas weather | 1 | 03:25 | google | US | [LIVE RADAR: Strong thunderstorms moving into SE Texas; Tornado Watch in effect](https://www.click2houston.com/news/local/2026/12/22/live-radar-strong-thunderstorms-moving-into-se-texas-tornado-watch-in-effect/) |
-| 2 | destroyer | 1 | 03:25 | google | US | [Trouble-plagued destroyer USS Zumwalt shifts homeport back to San Diego](https://www.sandiegouniontribune.com/2026/12/21/trouble-plagued-destroyer-uss-zumwalt-shifts-homeport-back-to-san-diego/) |
-| 3 | cutter gauthier | 1 | 03:25 | google | US | [Gauthier put in work to become elite goal-scorer for Ducks](https://www.nhl.com/news/cutter-gauthier-put-in-work-to-become-elite-goal-scorer-for-ducks) |
-| 4 | james marsden | 1 | 03:25 | google | US | ['Avengers: Doomsday' star James Marsden attends Thunder-Pistons game](https://www.oklahoman.com/picture-gallery/sports/nba/thunder/2026/12/22/see-avengers-doomsday-star-james-marsden-attending-thunder-vs-pistons-nba-game-photos/93353887007/) |
-| 5 | hayden panettiere | 1 | 03:25 | google | US | [Hayden Panettiere Hit With 4-Figure Creditors Claims Over Unpaid Verizon Bill After Death](https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hayden-panettiere-hit-4-figure-000117447.html) |
+| 1 | cyberattack | 1 | 11:37 | google, hn | US | [Why Canada is asking citizens to keep cash on hand](https://www.bbc.com/news/articles/cm3eejk80n51o) |
+| 2 | dallas weather | 1 | 03:25 | google | US | [LIVE RADAR: Strong thunderstorms moving into SE Texas; Tornado Watch in effect](https://www.click2houston.com/news/local/2026/12/22/live-radar-strong-thunderstorms-moving-into-se-texas-tornado-watch-in-effect/) |
+| 3 | destroyer | 1 | 03:25 | google | US | [Trouble-plagued destroyer USS Zumwalt shifts homeport back to San Diego](https://www.sandiegouniontribune.com/2026/12/21/trouble-plagued-destroyer-uss-zumwalt-shifts-homeport-back-to-san-diego/) |
+| 4 | cutter gauthier | 1 | 03:25 | google | US | [Gauthier put in work to become elite goal-scorer for Ducks](https://www.nhl.com/news/cutter-gauthier-put-in-work-to-become-elite-goal-scorer-for-ducks) |
+| 5 | james marsden | 1 | 03:25 | google | US | ['Avengers: Doomsday' star James Marsden attends Thunder-Pistons game](https://www.oklahoman.com/picture-gallery/sports/nba/thunder/2026/12/22/see-avengers-doomsday-star-james-marsden-attending-thunder-vs-pistons-nba-game-photos/93353887007/) |
 
 ## Top 5: Europe
 
@@ -31,20 +31,20 @@ Source problems: US X (trends24) US failed 1/1; US Reddit failed 1/1; EU X (tren
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
 | 1 | 马拉多纳死亡案宣判：6名医护人员获刑 | 1 | 03:25 | baidu |  |  |
-| 2 | 交警怒吼“快走开” 10秒后车祸发生 | 1 | 03:25 | baidu |  |  |
-| 3 | 这组数据太提气 | 1 | 03:25 | baidu |  |  |
-| 4 | 女子不缴暖气费靠蹭邻居暖气过冬 | 1 | 03:25 | baidu |  |  |
-| 5 | 巴西就9名中国公民遭迫害正式道歉 | 1 | 03:25 | baidu |  |  |
+| 2 | 中国半导体行业协会：不要再抱幻想 | 1 | 11:37 | baidu |  |  |
+| 3 | 交警怒吼“快走开” 10秒后车祸发生 | 1 | 03:25 | baidu |  |  |
+| 4 | 胡衡华被双开 | 1 | 11:37 | baidu |  |  |
+| 5 | 这组数据太提气 | 1 | 03:25 | baidu |  |  |
 
 ## Top 5: Global
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | Tommy DeVito (American football) | 1 | 03:25 | wiki |  |  |
-| 2 | Frankie Valli | 1 | 03:25 | wiki |  |  |
-| 3 | The Legend of Zelda (film) | 1 | 03:25 | wiki |  |  |
-| 4 | Richard Portnow | 1 | 03:25 | wiki |  |  |
-| 5 | Rav Wilding | 1 | 03:25 | wiki |  |  |
+| 1 | Tommy DeVito (American football) | 2 | 03:25 | wiki |  |  |
+| 2 | Frankie Valli | 2 | 03:25 | wiki |  |  |
+| 3 | The Legend of Zelda (film) | 2 | 03:25 | wiki |  |  |
+| 4 | Richard Portnow | 2 | 03:25 | wiki |  |  |
+| 5 | Rav Wilding | 2 | 03:25 | wiki |  |  |
 
 # AI focus
 
@@ -55,78 +55,78 @@ Source problems: US X (trends24) US failed 1/1; US Reddit failed 1/1; EU X (tren
 
 ## AI news today (searches: ai, artificial intelligence, superintelligence)
 
-- EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters (Reuters, 03:08)
-- Google lets schools turn off AI in search but leaves an oversight gap (TechTarget, 03:07)
-- Anthropic’s safety controls insufficient to stop rogue AI, researchers say (Al Jazeera, 02:58)
-- AI agent creator Pickle partners with Korean telcos, raises $73 mn from Altos, HSG (KED Global, 02:30)
-- Washington Post. . A data center is set to be deployed off Norway’s coast in early 2027, an initiative that will show how offshore wind can help meet surging electricity demand from artificial intelligence. (Facebook, 02:30)
-- AI regulations, consumer measures among new 2027 laws (Capitol City Now, 02:26)
-- The Psychology of Superintelligence (Psychology Today, 02:23)
-- More Voices Join Bullying Sin Fronteras in Calling for an International Agency for AI Oversight (Bullying Sin Fronteras, 02:19)
-- Meet Pangram, the AI Detector Dividing the Literary World (CNET, 02:18)
-- Your AI coding agent’s next skill could be a malware delivery system (CSO Online, 02:11)
-- OpenAI makes safety cases mandatory for all frontier AI research projects (SiliconANGLE, 02:05)
-- Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail (Politico, 02:03)
-- Exclusive / Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors (WSJ, 01:59)
-- SAP is buying French AI firm Pigment, will make it ‘SAP's enterprise planning platform of choice’ (CIO, 01:57)
-- Roxane Gay Defends The Rumpus Against Accusations of A.I. (The New York Times, 01:51)
-- The AI Spending Spree Is Biting Back (WSJ, 01:48)
-- Pope Leo’s encyclical key catalyst, guide in global AI conversation during 2026 (The Catholic Telegraph, 01:41)
-- White House Pushes Existing AI Laws as Congress and Big Tech Eye New Rules (PYMNTS.com, 01:23)
-- Google reportedly testing new advertising features in AI search results (SiliconANGLE, 01:21)
-- Watch as Kaiser Permanente nurses strike over artificial intelligence protections in hospitals (Video) (Sacramento Bee, 01:19)
+- Why an AI-Infused Curriculum Won’t Help Most Students (EdSurge, 11:35)
+- AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem (Scientific American, 11:30)
+- New Whitworth initiative aims for young people to reconnect with God amid AI disruptions (The Spokesman-Review, 11:30)
+- Business-ready data is the missing link between AI investment and ROI (VentureBeat, 11:26)
+- Business Brief: The year in artificial intelligence (The Globe and Mail, 11:26)
+- How is the dynamic between human scientists and AI agents unfolding? (Nature, 11:22)
+- Engineering process plants as code in the age of agentic artificial intelligence (Nature, 11:22)
+- AI copyright battles head into 2027 with key court rulings looming (Reuters, 11:06)
+- The Benefits and Risks of Proper AI Oversight (PharmExec.com, 11:05)
+- Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto (EIN News, 11:03)
+- How grassroots workers are taking back AI power (Rest of World, 11:02)
+- Is artificial intelligence destroying God's creation? (Florida Today, 11:01)
+- Jordan Peterson breaks his silence to warn of AI chatbot ‘totalitarian propaganda’ (Deseret News, 11:00)
+- Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office (WPR, 11:00)
+- Fears of out-of-control AI mount as lawmakers head home for holidays without acting (Los Angeles Times, 11:00)
+- Etsy’s AI ambitions are driving L.A. artists away at the worst possible time (Los Angeles Times, 11:00)
+- Luca Guadagnino made a movie about AI. It’s the humans who scare him (Los Angeles Times, 11:00)
+- JD Vance’s (kinda, sorta, not really) socialist vision for the AI future (Vox, 11:00)
+- AI avatars could give overworked managers a break – but at what cost? (ZDNET, 11:00)
+- CNY business leaders on artificial intelligence: ‘It’s going to change everything’ (Syracuse.com, 11:00)
 
 ## New AI methods: most upvoted papers on Hugging Face
 
-- [Self-Managing Agent Teams Achieve Collective Intelligence](https://huggingface.co/papers/2612.34628) (182 upvotes)
-- [Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](https://huggingface.co/papers/2612.33656) (76 upvotes)
-- [Ichnia: From General to Medical Deep Research](https://huggingface.co/papers/2612.34550) (46 upvotes)
-- [LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://huggingface.co/papers/2612.34577) (42 upvotes)
-- [Keep Moving, Robot](https://huggingface.co/papers/2612.35234) (41 upvotes)
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593) (39 upvotes)
-- [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://huggingface.co/papers/2612.34071) (37 upvotes)
-- [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://huggingface.co/papers/2612.29342) (33 upvotes)
-- [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://huggingface.co/papers/2612.31362) (32 upvotes)
-- [Intellect-4](https://huggingface.co/papers/2612.35428) (30 upvotes)
+- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899) (87 upvotes)
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593) (74 upvotes)
+- [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://huggingface.co/papers/2612.35514) (74 upvotes)
+- [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://huggingface.co/papers/2612.30173) (47 upvotes)
+- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744) (32 upvotes)
+- [Looping Can Improve LLM Self-Assessment](https://huggingface.co/papers/2612.36998) (31 upvotes)
+- [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410) (28 upvotes)
+- [RwR: Reconstructing High-Resolution Features without Reconstruction Loss](https://huggingface.co/papers/2612.36271) (23 upvotes)
+- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602) (20 upvotes)
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://huggingface.co/papers/2612.31345) (19 upvotes)
 
 ## New AI tools and skills: GitHub repos created this week, most starred
 
-- [anthropics/rattle](https://github.com/anthropics/rattle):  (31619 stars)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc): MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (22225 stars)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. (3094 stars)
-- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator): Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss (2237 stars)
-- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1735 stars)
-- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3): unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install (1545 stars)
-- [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator): Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com (1447 stars)
-- [RitOnchain/opentick](https://github.com/RitOnchain/opentick): Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (1361 stars)
-- [web-casa/divemakeup](https://github.com/web-casa/divemakeup): Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. (1350 stars)
-- [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator): Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn (1302 stars)
+- [anthropics/rattle](https://github.com/anthropics/rattle):  (31966 stars)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc): MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (22915 stars)
+- [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. (3313 stars)
+- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator): Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss (2239 stars)
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1748 stars)
+- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3): unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install (1554 stars)
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick): Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (1418 stars)
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup): Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. (1369 stars)
+- [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator): Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn (1303 stars)
+- [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator): AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss (1298 stars)
 
 ## Trending AI models on Hugging Face
 
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2414 likes)
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 1521 likes)
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 4736 likes)
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11325 likes)
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 858 likes)
-- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (image-text-to-text, 885 likes)
-- [apple/FLiTo](https://huggingface.co/apple/FLiTo) (image-to-3d, 877 likes)
-- [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb) (text-generation, 842 likes)
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 746 likes)
-- [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (image-text-to-text, 827 likes)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2454 likes)
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 1571 likes)
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 4785 likes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11372 likes)
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 878 likes)
+- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (image-text-to-text, 892 likes)
+- [apple/FLiTo](https://huggingface.co/apple/FLiTo) (image-to-3d, 898 likes)
+- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 770 likes)
+- [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb) (text-generation, 852 likes)
+- [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (image-text-to-text, 855 likes)
 
 ## AI on Hacker News (last 24h)
 
 - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) (1689 points, 512 comments, [discussion](https://news.ycombinator.com/item?id=51002442))
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) (1341 points, 272 comments, [discussion](https://news.ycombinator.com/item?id=51008586))
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) (1512 points, 311 comments, [discussion](https://news.ycombinator.com/item?id=51008586))
 - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) (1285 points, 525 comments, [discussion](https://news.ycombinator.com/item?id=51002896))
 - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) (1261 points, 561 comments, [discussion](https://news.ycombinator.com/item?id=51004044))
 - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) (1261 points, 350 comments, [discussion](https://news.ycombinator.com/item?id=51002983))
-- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (631 points, 269 comments, [discussion](https://news.ycombinator.com/item?id=51009951))
-- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) (491 points, 490 comments, [discussion](https://news.ycombinator.com/item?id=51010756))
-- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) (411 points, 197 comments, [discussion](https://news.ycombinator.com/item?id=51011848))
-- [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) (301 points, 165 comments, [discussion](https://news.ycombinator.com/item?id=51010557))
-- [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) (279 points, 120 comments, [discussion](https://news.ycombinator.com/item?id=51012173))
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (652 points, 273 comments, [discussion](https://news.ycombinator.com/item?id=51009951))
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (573 points, 62 comments, [discussion](https://news.ycombinator.com/item?id=51016411))
+- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) (508 points, 513 comments, [discussion](https://news.ycombinator.com/item?id=51010756))
+- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) (454 points, 226 comments, [discussion](https://news.ycombinator.com/item?id=51011848))
+- [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) (434 points, 216 comments, [discussion](https://news.ycombinator.com/item?id=51012173))
 
 ---
 
