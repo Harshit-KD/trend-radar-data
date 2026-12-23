@@ -2,9 +2,9 @@ Trend summaries for the last 6 day(s), newest first.
 
 # Trends for 2026-12-23 (UTC)
 
-3 snapshots, 03:25 to 19:06 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
+4 snapshots, 03:25 to 23:45 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
 
-Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (trends24) ES failed 3/3; EU X (trends24) FR failed 3/3; EU X (trends24) IT failed 3/3; EU X (trends24) DE failed 3/3; EU X (trends24) GB failed 3/3; WW Reddit failed 3/3.
+Source problems: US X (trends24) US failed 4/4; US Reddit failed 4/4; EU X (trends24) ES failed 4/4; EU X (trends24) FR failed 4/4; EU X (trends24) IT failed 4/4; EU X (trends24) DE failed 4/4; EU X (trends24) GB failed 4/4; WW Reddit failed 4/4.
 
 ## Top 5: United States
 
@@ -12,9 +12,9 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 |---|---|---|---|---|---|---|
 | 1 | cyberattack | 1 | 11:37 | google, hn | US | [Why Canada is asking citizens to keep cash on hand](https://www.bbc.com/news/articles/cm3eejk80n51o) |
 | 2 | russo brothers avengers: secret wars | 1 | 19:06 | google, wiki | US | [Tom Holland’s Spider-Man Will Return in ‘Avengers: Secret Wars’](https://collider.com/avengers-secret-wars-tom-holland-spider-man/) |
-| 3 | dallas weather | 1 | 03:25 | google | US | [LIVE RADAR: Strong thunderstorms moving into SE Texas; Tornado Watch in effect](https://www.click2houston.com/news/local/2026/12/22/live-radar-strong-thunderstorms-moving-into-se-texas-tornado-watch-in-effect/) |
-| 4 | destroyer | 1 | 03:25 | google | US | [Trouble-plagued destroyer USS Zumwalt shifts homeport back to San Diego](https://www.sandiegouniontribune.com/2026/12/21/trouble-plagued-destroyer-uss-zumwalt-shifts-homeport-back-to-san-diego/) |
-| 5 | cutter gauthier | 1 | 03:25 | google | US | [Gauthier put in work to become elite goal-scorer for Ducks](https://www.nhl.com/news/cutter-gauthier-put-in-work-to-become-elite-goal-scorer-for-ducks) |
+| 3 | judge | 1 | 23:45 | google, news | US | [Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live](https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest) |
+| 4 | dallas weather | 1 | 03:25 | google | US | [LIVE RADAR: Strong thunderstorms moving into SE Texas; Tornado Watch in effect](https://www.click2houston.com/news/local/2026/12/22/live-radar-strong-thunderstorms-moving-into-se-texas-tornado-watch-in-effect/) |
+| 5 | destroyer | 1 | 03:25 | google | US | [Trouble-plagued destroyer USS Zumwalt shifts homeport back to San Diego](https://www.sandiegouniontribune.com/2026/12/21/trouble-plagued-destroyer-uss-zumwalt-shifts-homeport-back-to-san-diego/) |
 
 ## Top 5: Europe
 
@@ -31,20 +31,20 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
 | 1 | AI短剧会过时吗 | 1 | 19:06 | baidu |  |  |
-| 2 | 马拉多纳死亡案宣判：6名医护人员获刑 | 1 | 03:25 | baidu |  |  |
-| 3 | 中国半导体行业协会：不要再抱幻想 | 1 | 11:37 | baidu |  |  |
-| 4 | “三亚最低气温0℃”不实 | 2 | 11:37 | baidu |  |  |
-| 5 | 多地延长职工医保最低缴费年限 | 1 | 19:06 | baidu |  |  |
+| 2 | “三亚最低气温0℃”不实 | 3 | 11:37 | baidu |  |  |
+| 3 | 多地延长职工医保最低缴费年限 | 2 | 19:06 | baidu |  |  |
+| 4 | 国家级都市圈再+1 | 2 | 19:06 | baidu |  |  |
+| 5 | 高能同步辐射光源通过国家验收 | 2 | 19:06 | baidu |  |  |
 
 ## Top 5: Global
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | Tommy DeVito (American football) | 3 | 03:25 | wiki |  |  |
-| 2 | Frankie Valli | 3 | 03:25 | wiki |  |  |
-| 3 | The Legend of Zelda (film) | 3 | 03:25 | wiki |  |  |
-| 4 | Richard Portnow | 3 | 03:25 | wiki |  |  |
-| 5 | Rav Wilding | 3 | 03:25 | wiki |  |  |
+| 1 | Tommy DeVito (American football) | 4 | 03:25 | wiki |  |  |
+| 2 | Frankie Valli | 4 | 03:25 | wiki |  |  |
+| 3 | The Legend of Zelda (film) | 4 | 03:25 | wiki |  |  |
+| 4 | Richard Portnow | 4 | 03:25 | wiki |  |  |
+| 5 | Rav Wilding | 4 | 03:25 | wiki |  |  |
 
 # AI focus
 
@@ -57,78 +57,78 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 
 ## AI news today (searches: ai, artificial intelligence, superintelligence)
 
-- To build more trust in AI, educate more—and more diverse—data scientists (TechTarget, 19:02)
-- CFOs need to look beyond AI efficiency gains in 2027, OneStream CEO says (CFO Dive, 19:01)
-- The 0→1 Gate Invention: How Vatsal Soin’s Filed Patents Check, Score AI Models, Superintelligence & Singularity Pre-Execution (Ukhrul Times, 18:52)
-- Inside Anthropic, AI agents run the show and humans try to catch up (TechCrunch, 18:51)
-- Hillary Clinton: AI Isn’t Super Intelligence, It’s ‘Alien’ Intelligence (Breitbart, 18:49)
-- CVS Gives Pharmacists 1 Million Hours Back With AI (PYMNTS.com, 18:49)
-- What parents should know before buying AI toys for Christmas (FOX19 / Cincinnati, 18:48)
-- Jack of All Trades, Master of None (Communications of the ACM -, 18:46)
-- A year of deception: The AI fakes that shaped 2026 (AFP Fact Check, 18:42)
-- Commentary: Arizona should cap what AI agents and their operators can do (Arizona Mirror, 18:37)
-- Get 320+ AI models and creative tools for $59.99 for life (MySA, 18:37)
-- For Retailers, AI Slop Destroys Consumer Trust. There’s a Simple Solution. (BizTech Magazine, 18:32)
-- "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts (Ars Technica, 18:30)
-- AI Can Help Manage Your Finances. Banks Have Concerns (Broadband Breakfast, 18:30)
-- Woman tries to extort $300K from ex-lawyer with AI porn threat, Miami police say (Miami Herald, 18:28)
-- How to fight AI with AI (CSO Online, 18:24)
-- Pennsylvania’s AI ad disclosure law is here. Here’s what businesses and marketing agencies need to know. (Pittsburgh's Public Source, 18:23)
-- Serena Williams Facing Criticism For Artificial Intelligence Announcement (The Spun, 18:20)
-- AI’s Future May Be Smaller Than You Think (Forbes, 18:19)
-- Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China (TheWrap, 18:17)
+- AI safety report reveals new details about Anthropic’s internal agent swarms (SiliconANGLE, 23:43)
+- ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds (SiliconANGLE, 23:38)
+- China Proposes New Export Controls on AI, Biomedicine and Photovoltaic Technologies (JD Supra, 23:36)
+- Waukesha police use new AI software to solve crimes, help students (FOX6 News Milwaukee, 23:34)
+- "Urgent moment for AI": OpenAI CEO Altman proposes a federal agency to place "limits on how smart AI can be" relative to humans (ANI News, 23:27)
+- South Carolina lawmakers weighing AI’s role in classrooms (WIS News 10, 23:25)
+- Sam Altman wants the US government to create a federal agency to regulate AI systems (SiliconANGLE, 23:24)
+- Perriello takes leadership role in national AI initiative (cbs19news.com, 23:15)
+- AI agents planned their 'wedding' — can we call them conscious? (NPR, 23:12)
+- SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence (The Washington Post, 23:11)
+- Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' (WCIV, 23:04)
+- The pros and cons of using AI for personal finances (NPR, 23:04)
+- Fake faces, familiar voices: How scammers are using AI (WBMA, 23:03)
+- Diving into the Discourse Episode 38: AI and the Future of Jobs (CSUN Newsroom, 22:56)
+- What Your Written Security Plan Should Say About AI (CPA Practice Advisor, 22:56)
+- AI can seem deeply human. Is it cosplay or consciousnes? (NPR, 22:55)
+- Religion: Incarnation and Artificial Intelligence (Morgan Hill Times, 22:54)
+- Mimagie Uses Artificial Intelligence to Promote Human Connection in Its New Year Campaign (Roastbrief US, 22:54)
+- At the tactical edge, zero trust protects the data that drives the mission (Federal News Network, 22:48)
+- Fearing the technology they spent years helping to create (The World from PRX, 22:47)
 
 ## New AI methods: most upvoted papers on Hugging Face
 
-- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899) (93 upvotes)
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593) (82 upvotes)
-- [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://huggingface.co/papers/2612.35514) (76 upvotes)
-- [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://huggingface.co/papers/2612.30173) (54 upvotes)
-- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744) (36 upvotes)
-- [Looping Can Improve LLM Self-Assessment](https://huggingface.co/papers/2612.36998) (35 upvotes)
-- [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410) (34 upvotes)
-- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602) (28 upvotes)
+- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899) (94 upvotes)
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593) (84 upvotes)
+- [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://huggingface.co/papers/2612.35514) (78 upvotes)
+- [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://huggingface.co/papers/2612.30173) (55 upvotes)
+- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744) (38 upvotes)
+- [Looping Can Improve LLM Self-Assessment](https://huggingface.co/papers/2612.36998) (36 upvotes)
+- [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410) (35 upvotes)
+- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602) (29 upvotes)
 - [RwR: Reconstructing High-Resolution Features without Reconstruction Loss](https://huggingface.co/papers/2612.36271) (25 upvotes)
 - [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://huggingface.co/papers/2612.31345) (22 upvotes)
 
 ## New AI tools and skills: GitHub repos created this week, most starred
 
-- [anthropics/rattle](https://github.com/anthropics/rattle):  (32269 stars)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc): MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (23333 stars)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. (3413 stars)
-- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator): Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss (2239 stars)
-- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1767 stars)
-- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3): unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install (1557 stars)
-- [PycKamil/skyfall](https://github.com/PycKamil/skyfall): A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. (1536 stars)
-- [RitOnchain/opentick](https://github.com/RitOnchain/opentick): Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (1447 stars)
-- [web-casa/divemakeup](https://github.com/web-casa/divemakeup): Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. (1386 stars)
-- [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator): Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn (1303 stars)
+- [anthropics/rattle](https://github.com/anthropics/rattle):  (32395 stars)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc): MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (23435 stars)
+- [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. (3479 stars)
+- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator): Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss (1928 stars)
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall): A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. (1830 stars)
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1769 stars)
+- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3): unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install (1559 stars)
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick): Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (1458 stars)
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup): Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. (1390 stars)
+- [qybaihe/skyphone](https://github.com/qybaihe/skyphone): Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. (973 stars)
 
 ## Trending AI models on Hugging Face
 
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2507 likes)
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 1609 likes)
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 4818 likes)
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11417 likes)
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 892 likes)
-- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (image-text-to-text, 902 likes)
-- [apple/FLiTo](https://huggingface.co/apple/FLiTo) (image-to-3d, 918 likes)
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 790 likes)
-- [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (image-text-to-text, 885 likes)
-- [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb) (text-generation, 867 likes)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2535 likes)
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 1646 likes)
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 4851 likes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11464 likes)
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 924 likes)
+- [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (image-text-to-text, 914 likes)
+- [apple/FLiTo](https://huggingface.co/apple/FLiTo) (image-to-3d, 935 likes)
+- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 808 likes)
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 523 likes)
+- [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (image-text-to-text, 921 likes)
 
 ## AI on Hacker News (last 24h)
 
 - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) (1689 points, 512 comments, [discussion](https://news.ycombinator.com/item?id=51002442))
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) (1518 points, 659 comments, [discussion](https://news.ycombinator.com/item?id=51019938))
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) (1573 points, 703 comments, [discussion](https://news.ycombinator.com/item?id=51019938))
 - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) (1512 points, 311 comments, [discussion](https://news.ycombinator.com/item?id=51008586))
 - [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) (1285 points, 525 comments, [discussion](https://news.ycombinator.com/item?id=51002896))
 - [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) (1261 points, 561 comments, [discussion](https://news.ycombinator.com/item?id=51004044))
 - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) (1261 points, 350 comments, [discussion](https://news.ycombinator.com/item?id=51002983))
-- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (788 points, 99 comments, [discussion](https://news.ycombinator.com/item?id=51016411))
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (808 points, 105 comments, [discussion](https://news.ycombinator.com/item?id=51016411))
 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (652 points, 273 comments, [discussion](https://news.ycombinator.com/item?id=51009951))
-- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) (534 points, 158 comments, [discussion](https://news.ycombinator.com/item?id=51022703))
-- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) (508 points, 513 comments, [discussion](https://news.ycombinator.com/item?id=51010756))
+- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) (564 points, 184 comments, [discussion](https://news.ycombinator.com/item?id=51022703))
+- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) (512 points, 417 comments, [discussion](https://news.ycombinator.com/item?id=51020354))
 
 ---
 
