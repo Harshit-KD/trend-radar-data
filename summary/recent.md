@@ -2,9 +2,9 @@ Trend summaries for the last 7 day(s), newest first.
 
 # Trends for 2026-12-27 (UTC)
 
-3 snapshots, 00:54 to 15:26 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
+4 snapshots, 00:54 to 20:44 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
 
-Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (trends24) ES failed 3/3; EU X (trends24) GB failed 3/3; EU X (trends24) FR failed 3/3; EU X (trends24) DE failed 3/3; EU X (trends24) IT failed 3/3; WW Reddit failed 3/3.
+Source problems: US X (trends24) US failed 4/4; US Reddit failed 4/4; EU X (trends24) ES failed 4/4; EU X (trends24) GB failed 4/4; EU X (trends24) FR failed 4/4; EU X (trends24) DE failed 4/4; EU X (trends24) IT failed 4/4; WW Reddit failed 4/4.
 
 ## Top 5: United States
 
@@ -20,11 +20,11 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | nets – pelicans | 1 | 00:54 | google | DE, FR, ES | [LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET](https://www.netsdaily.com/nets-discussion/118156/nets-pelicans-game-thread-december-26-2026) |
-| 2 | magic – raptors | 1 | 00:54 | google | DE, FR | [Orlando Magic vs. Toronto Raptors: Game Preview](https://orlandomagic.com/news/orlando-magic-toronto-raptors-game-preview-injury-report-20261226) |
-| 3 | lox pratt | 1 | 00:54 | google | FR, IT | [Johnny Flynn Says It Was ‘Easy’ to Build the Malfoy Father-Son Bond with Lox Pratt in ‘Harry Potter’ Series (Exclusive)](https://people.com/johnny-flynn-recalls-how-he-and-lox-pratt-built-a-believable-father-son-relationship-for-new-harry-potter-tv-series-exclusive-12404392) |
-| 4 | anderlecht | 1 | 15:26 | google | GB, FR | [Anderlecht vs Sint-Truiden: Belgian Pro League stats & head-to-head](https://www.bbc.co.uk/sport/football/live/c67881j935kjt) |
-| 5 | al-nassr - al-wasl | 1 | 15:26 | google | IT, ES | [Pronostico Al Nassr-Al Wasl: analisi e probabili formazioni 27/12/2026 AFC Champions League Elite](https://www.calcio.com/pronostici/pronostico-al-nassr-al-wasl-analisi-e-probabili-formazioni-27122026-afc-champions-league-elite) |
+| 1 | rockets – thunder | 1 | 20:44 | google | DE, FR, IT, ES | [Injury Notes: Thunder, Wemby, Hornets, Wizards](https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html) |
+| 2 | nets – pelicans | 1 | 00:54 | google | DE, FR, ES | [LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET](https://www.netsdaily.com/nets-discussion/118156/nets-pelicans-game-thread-december-26-2026) |
+| 3 | magic – raptors | 1 | 00:54 | google | DE, FR | [Orlando Magic vs. Toronto Raptors: Game Preview](https://orlandomagic.com/news/orlando-magic-toronto-raptors-game-preview-injury-report-20261226) |
+| 4 | lox pratt | 1 | 00:54 | google | FR, IT | [Johnny Flynn Says It Was ‘Easy’ to Build the Malfoy Father-Son Bond with Lox Pratt in ‘Harry Potter’ Series (Exclusive)](https://people.com/johnny-flynn-recalls-how-he-and-lox-pratt-built-a-believable-father-son-relationship-for-new-harry-potter-tv-series-exclusive-12404392) |
+| 5 | anderlecht | 1 | 15:26 | google | GB, FR | [Anderlecht vs Sint-Truiden: Belgian Pro League stats & head-to-head](https://www.bbc.co.uk/sport/football/live/c67881j935kjt) |
 
 ## Top 5: China
 
@@ -40,11 +40,11 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | Harry Potter (TV series) | 3 | 00:54 | wiki |  |  |
-| 2 | Werwulf | 3 | 00:54 | wiki |  |  |
-| 3 | King (2026 film) | 3 | 00:54 | wiki |  |  |
-| 4 | Avengers: Doomsday | 3 | 00:54 | wiki |  |  |
-| 5 | Clint Eastwood | 3 | 00:54 | wiki |  |  |
+| 1 | Harry Potter (TV series) | 4 | 00:54 | wiki |  |  |
+| 2 | Werwulf | 4 | 00:54 | wiki |  |  |
+| 3 | King (2026 film) | 4 | 00:54 | wiki |  |  |
+| 4 | Avengers: Doomsday | 4 | 00:54 | wiki |  |  |
+| 5 | Clint Eastwood | 4 | 00:54 | wiki |  |  |
 
 # AI focus
 
@@ -56,81 +56,82 @@ Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (tren
 - AI用代码拍片了 影视行业该慌吗 (China, 1h, matched: ai)
 - Deepseek Harness (China, 1h, matched: deepseek)
 - 多所高校通知：勒索病毒与AI攻击叠加 (China, 1h, matched: ai)
+- 聊天内容打码被AI轻松还原 民警提醒 (China, 1h, matched: ai)
 
 ## AI news today (searches: ai, artificial intelligence, superintelligence)
 
-- Altman's Rural Ranch Has a Prepper's Vibe (Newser, 15:22)
-- AI-assisted cyberattacks target China's financial payment systems: Report (Anadolu Ajansı, 15:11)
-- AI models think GPT-6.2 Astra is hilarious, humans don't (The Decoder, 15:09)
-- AI psychosis study: Who was already ill? (KevinMD.com, 15:03)
-- 2 Monster AI Chip Stocks to Buy for 2027 (The Motley Fool, 15:00)
-- The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI (PetaPixel, 14:50)
-- Trinity Girls Network to Host AI Education Event at NGO CSW71 Forum in New York (Florida Today, 14:50)
-- ‘A very bleak future’: Geoffrey Hinton flags AI cyberattack risks, calls for FDA-style regulation (Firstpost, 14:48)
-- The Geopolitics of New Technologies (Left Voice, 14:44)
-- Purple America is coming, and the moderates have nothing to do with it (Blaze Media, 14:30)
-- Businesses Without Humans (Sebastian Barros Newsletter, 14:26)
-- "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts (The Decoder, 14:19)
-- If AI Breaks Everything, I'd Retire On These 2 Dividends (Seeking Alpha, 14:15)
-- Arbitration Law Reform: When Artificial Intelligence Fabricates Justice -By Fransiscus Nanga Roka (Opinion Nigeria, 14:11)
-- APEBI highlights artificial intelligence as driver of small business competitiveness in Morocco (Tech Review Africa, 14:10)
-- How AI Affects Chip Supply Chains (IDN-InDepthNews, 14:05)
-- Can we just not? A manifesto on defeating the AI apocalypse with laziness (The Guardian, 14:02)
-- What people get wrong about Ai Ogura’s personality (Motorsport.com, 14:00)
-- AI hurt the rental market, so he used it to find an apartment (The Seattle Times, 14:00)
-- The schooling that's undercut education / Opinion (Kitsap Sun, 14:00)
+- A slang term meaning 'AI took my job' is word of the year in Japan (Mashable, 20:31)
+- ‘Artificial’ Scores $91,000 Per Theater Average After Moving From Amazon to Neon (Yahoo News Singapore, 20:23)
+- Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse (Gizmodo, 20:21)
+- Michael Moritz warns AI startups that money will be far harder to raise (Startup Fortune, 20:14)
+- David Sacks: Anthropic is riskiest superintelligence company (Traders Union, 20:05)
+- Letter: Alachua County’s AI rules were written before AI agents, and it’s time for an update (Alachua Chronicle, 20:04)
+- Copilot for JetBrains Update (App Developer Magazine, 20:00)
+- AgentMsgr Launches an AI Agent Team Workspace for ChatGPT and Claude Users (Florida Today, 20:00)
+- Gamers have had enough of AI slop as new research reveals growing resistance (GAMINGbible, 20:00)
+- Investors are increasingly turning their attention to AI monetisation (Le Temps, 19:58)
+- Why AI Can’t Replace Fitness Coaches According To Garmin’s New Buy-Out (Yahoo Finance Singapore, 19:50)
+- Elon Musk's X may soon fill your feed with AI-generated articles thanks to this platform change (Mashable SEA, 19:49)
+- AISA Launches AI Fluency Assessment for Teams to Show How Well People Use AI (The Journal News / lohud.com, 19:45)
+- ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances (WZZM13.com, 19:45)
+- SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14 (Security Affairs, 19:41)
+- 'Godfather of AI' says he would do the same thing he did in the 1980s when he pioneered artificial neural networks—but shares his only regret (Fortune, 19:41)
+- 'It wouldn't': Godfather of AI warns superintelligent machines may not keep humans around (MEAWW News, 19:40)
+- Google restricts cryptography research on Gemini, joining Anthropic and OpenAI (Business Insider, 19:34)
+- Small business owner on her AI ads: 'I won't be apologetic for it' (The Next Web, 19:33)
+- Ambi Robotics launches AI Skill Suite, powered by AmbiOS (The Robot Report, 19:32)
 
 ## New AI methods: most upvoted papers on Hugging Face
 
-- [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) (227 upvotes)
-- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) (185 upvotes)
+- [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) (229 upvotes)
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) (186 upvotes)
 - [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM](https://huggingface.co/papers/2612.32186) (78 upvotes)
 - [Omni-Agent: Harnessing Agents for Any Modality](https://huggingface.co/papers/2612.35524) (68 upvotes)
-- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://huggingface.co/papers/2612.31967) (59 upvotes)
+- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://huggingface.co/papers/2612.31967) (61 upvotes)
 - [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://huggingface.co/papers/2612.39353) (48 upvotes)
 - [WorldVerse: Any Views To Compose, One World To Traverse](https://huggingface.co/papers/2612.39578) (37 upvotes)
+- [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443) (35 upvotes)
 - [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://huggingface.co/papers/2612.41368) (34 upvotes)
-- [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443) (34 upvotes)
 - [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897) (32 upvotes)
 
 ## New AI tools and skills: GitHub repos created this week, most starred
 
-- [yetone/alma](https://github.com/yetone/alma): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (6652 stars)
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (2877 stars)
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter): Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com (2715 stars)
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator): 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ (2313 stars)
-- [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak): Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 (1609 stars)
-- [pingdotgg/t3os](https://github.com/pingdotgg/t3os): An OS for your agents. Pretty sloppy. Early alpha. Be careful. (1546 stars)
-- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. (1231 stars)
-- [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest): AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 (1196 stars)
-- [erfanzar/inferrax](https://github.com/erfanzar/inferrax): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM (911 stars)
-- [binkljinokef/dsh-purge](https://github.com/binkljinokef/dsh-purge): dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a (818 stars)
+- [yetone/alma](https://github.com/yetone/alma): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (6803 stars)
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (3144 stars)
+- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter): Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com (2890 stars)
+- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator): 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ (2535 stars)
+- [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak): Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 (1616 stars)
+- [pingdotgg/t3os](https://github.com/pingdotgg/t3os): An OS for your agents. Pretty sloppy. Early alpha. Be careful. (1599 stars)
+- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. (1239 stars)
+- [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest): AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 (1197 stars)
+- [erfanzar/inferrax](https://github.com/erfanzar/inferrax): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM (940 stars)
+- [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC): Fuck Claude! (╬▔皿▔)╯ (850 stars)
 
 ## Trending AI models on Hugging Face
 
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2114 likes)
-- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 1009 likes)
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2899 likes)
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11908 likes)
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 5275 likes)
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 1189 likes)
-- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 585 likes)
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 1045 likes)
-- [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) (image-text-to-text, 549 likes)
-- [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) (image-text-to-text, 408 likes)
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 1033 likes)
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2142 likes)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2931 likes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11939 likes)
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 5293 likes)
+- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 1202 likes)
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 603 likes)
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (automatic-speech-recognition, 527 likes)
+- [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) (image-text-to-text, 562 likes)
+- [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) (image-text-to-text, 427 likes)
 
 ## AI on Hacker News (last 24h)
 
 - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (1114 points, 440 comments, [discussion](https://news.ycombinator.com/item?id=51062875))
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (283 points, 174 comments, [discussion](https://news.ycombinator.com/item?id=51072023))
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (446 points, 232 comments, [discussion](https://news.ycombinator.com/item?id=51072023))
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) (283 points, 195 comments, [discussion](https://news.ycombinator.com/item?id=51073598))
 - [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) (254 points, 143 comments, [discussion](https://news.ycombinator.com/item?id=51062008))
 - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) (241 points, 155 comments, [discussion](https://news.ycombinator.com/item?id=51062125))
 - [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (200 points, 311 comments, [discussion](https://news.ycombinator.com/item?id=51063812))
-- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) (188 points, 42 comments, [discussion](https://news.ycombinator.com/item?id=51066798))
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) (192 points, 43 comments, [discussion](https://news.ycombinator.com/item?id=51066798))
 - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) (179 points, 191 comments, [discussion](https://news.ycombinator.com/item?id=51058031))
-- [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) (131 points, 68 comments, [discussion](https://news.ycombinator.com/item?id=51068225))
-- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) (92 points, 50 comments, [discussion](https://news.ycombinator.com/item?id=51070459))
-- [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) (91 points, 105 comments, [discussion](https://news.ycombinator.com/item?id=51056347))
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (149 points, 175 comments, [discussion](https://news.ycombinator.com/item?id=51074534))
+- [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) (134 points, 73 comments, [discussion](https://news.ycombinator.com/item?id=51068225))
 
 ---
 
