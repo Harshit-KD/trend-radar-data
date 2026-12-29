@@ -2,19 +2,19 @@ Trend summaries for the last 7 day(s), newest first.
 
 # Trends for 2026-12-29 (UTC)
 
-2 snapshots, 03:45 to 12:44 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
+3 snapshots, 03:45 to 20:50 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
 
-Source problems: US X (trends24) US failed 2/2; US Reddit failed 2/2; EU X (trends24) DE failed 2/2; EU X (trends24) ES failed 2/2; EU X (trends24) FR failed 2/2; EU X (trends24) IT failed 2/2; EU X (trends24) GB failed 2/2; WW Reddit failed 2/2.
+Source problems: US X (trends24) US failed 3/3; US Reddit failed 3/3; EU X (trends24) DE failed 3/3; EU X (trends24) ES failed 3/3; EU X (trends24) FR failed 3/3; EU X (trends24) IT failed 3/3; EU X (trends24) GB failed 3/3; WW Reddit failed 3/3.
 
 ## Top 5: United States
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
 | 1 | flight | 1 | 12:44 | google, news | US | [American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html) |
-| 2 | jordan walsh | 1 | 03:45 | google | US | [Celtics' Derrick White Singles Out Unsung Hero After Shutting Down Giannis Antetokounmpo](https://nesn.com/boston-celtics/news/celtics-derrick-white-singles-out-unsung-hero-after-shutting-down-giannis-antetokounmpo/5be676803cb7cf4319599ec8) |
-| 3 | neemias queta | 1 | 03:45 | google | US | [Finding Neemi: The discovery and unlikely rise of Celtics center Neemias Queta](https://www.bostonglobe.com/2026/12/28/sports/neemias-queta-celtics/) |
-| 4 | sam merrill | 1 | 03:45 | google | US | [Central Notes: Merrill, Wesley, Siakam, Essengue](https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html) |
-| 5 | why is teslaa inactive | 1 | 03:45 | google | US | [Lions WR Amon-Ra St. Brown active for MNF despite broken rib](https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib) |
+| 2 | championship | 1 | 20:50 | google, wiki | US | [PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker – live](https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live) |
+| 3 | jordan walsh | 1 | 03:45 | google | US | [Celtics' Derrick White Singles Out Unsung Hero After Shutting Down Giannis Antetokounmpo](https://nesn.com/boston-celtics/news/celtics-derrick-white-singles-out-unsung-hero-after-shutting-down-giannis-antetokounmpo/5be676803cb7cf4319599ec8) |
+| 4 | neemias queta | 1 | 03:45 | google | US | [Finding Neemi: The discovery and unlikely rise of Celtics center Neemias Queta](https://www.bostonglobe.com/2026/12/28/sports/neemias-queta-celtics/) |
+| 5 | sam merrill | 1 | 03:45 | google | US | [Central Notes: Merrill, Wesley, Siakam, Essengue](https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html) |
 
 ## Top 5: Europe
 
@@ -23,8 +23,8 @@ Source problems: US X (trends24) US failed 2/2; US Reddit failed 2/2; EU X (tren
 | 1 | suns – warriors | 1 | 03:45 | google | DE, FR, IT, ES | [Golden State Warriors vs Phoenix Suns Prediction, Picks & Odds / NBA Monday](https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-phoenix-suns-prediction-odds-6020027/) |
 | 2 | 2027 | 1 | 03:45 | google, news, hn | GB | [Andy Burnham confirms six new laws - one starts on January 1](https://www.express.co.uk/news/uk/2277546/andy-burnham-new-laws-2027) |
 | 3 | celtics – cavaliers | 1 | 03:45 | google | FR, IT, ES | [Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32 12/28/26](https://www.celticsblog.com/boston-celtics-game-previews/153311/cleveland-cavaliers-14-17-at-boston-celtics-23-8-game-32-12-28-26) |
-| 4 | raptors – pelicans | 1 | 03:45 | google | FR, ES | [Raptors 108-95 Pelicans (Dec 28, 2026) Game Recap](https://www.espn.com/nba/recap?gameId=401910207) |
-| 5 | rocher dordogne | 1 | 03:45 | google | FR | [Un rocher préhistorique classé monument historique partiellement détruit en Dordogne, une enquête ouverte](https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html) |
+| 4 | benfica – sporting | 1 | 20:50 | google | DE, IT, ES | [Benfica-Sporting: dérbi eterno escaldante a fechar o ano](https://www.abola.pt/futebol/jogo/benfica-sporting-11216398/liveblog) |
+| 5 | hacker | 1 | 20:50 | google | ES | [Google says attacker stole code of Gemini AI models in cyber breach](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html) |
 
 ## Top 5: China
 
@@ -32,101 +32,102 @@ Source problems: US X (trends24) US failed 2/2; US Reddit failed 2/2; EU X (tren
 |---|---|---|---|---|---|---|
 | 1 | DeepSeek大神：明年AI将强到无法想象 | 1 | 03:45 | baidu |  |  |
 | 2 | 人民日报评李乃文批一些演员不如AI | 1 | 03:45 | baidu |  |  |
-| 3 | 普京向芬兰总统致歉 | 1 | 03:45 | baidu |  |  |
-| 4 | 国务院国资委：将加大回购增持力度 | 1 | 12:44 | baidu |  |  |
-| 5 | 被韩国人疯抢的中国主食 贵过车厘子 | 1 | 12:44 | baidu |  |  |
+| 3 | 被韩国人疯抢的中国主食 贵过车厘子 | 2 | 12:44 | baidu |  |  |
+| 4 | 激发“进”的动能 | 2 | 12:44 | baidu |  |  |
+| 5 | 热搜年度报告回望2026 | 2 | 12:44 | baidu |  |  |
 
 ## Top 5: Global
 
 | # | Topic | Hours | First seen | Platforms | Countries | Context |
 |---|---|---|---|---|---|---|
-| 1 | Cuba | 2 | 03:45 | wiki, news, hn |  | In Cuba, the White House could have a simpler economic picture than in Iran |
-| 2 | Jarman Impey | 2 | 03:45 | wiki |  |  |
-| 3 | Miguel Díaz-Canel | 2 | 03:45 | wiki |  |  |
-| 4 | 2027 PDC World Darts Championship | 2 | 03:45 | wiki |  |  |
-| 5 | Avengers: Doomsday | 2 | 03:45 | wiki |  |  |
+| 1 | Cuba | 3 | 03:45 | wiki, news, hn |  | In Cuba, the White House could have a simpler economic picture than in Iran |
+| 2 | Jarman Impey | 3 | 03:45 | wiki |  |  |
+| 3 | Miguel Díaz-Canel | 3 | 03:45 | wiki |  |  |
+| 4 | 2027 PDC World Darts Championship | 3 | 03:45 | wiki |  |  |
+| 5 | Avengers: Doomsday | 3 | 03:45 | wiki |  |  |
 
 # AI focus
 
 ## AI topics in the trend lists (any region, any rank)
 
+- hacker (Europe, 1h, matched: ai, gemini): [Google says attacker stole code of Gemini AI models in cyber breach](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html)
 - DeepSeek大神：明年AI将强到无法想象 (China, 1h, matched: ai, deepseek)
 - 人民日报评李乃文批一些演员不如AI (China, 1h, matched: ai)
 
 ## AI news today (searches: ai, artificial intelligence, superintelligence)
 
-- Google AI Mode Testing Location Tags On Product Images (Search Engine Roundtable, 12:41)
-- From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027 (Euronews.com, 12:40)
-- Predictive Healthcare: AI Is Changing The Way We Detect And Treat Disease (Forbes, 12:33)
-- Can the US chip bill curb the global rise of China’s open-weight AI? (South China Morning Post, 12:30)
-- The Hotel Industry Does Not Need Another AI Revolution. It Needs a Revolution in Thinking. (Hospitality Net, 12:28)
-- Opinion / How to put a price on Silicon Valley’s recklessness (The Washington Post, 12:24)
-- PlayStation Privacy Policy: Data Can Train AI (shattered.io, 12:24)
-- If AI isn’t alive, how can it come after my job? (TechTarget, 12:21)
-- AI measures fat around the heart to uncover signs of cardiovascular risk (Medical Xpress, 12:20)
-- Crystal Ball 2027: AI can transform manufacturing of complex, configurable products (Smart Industry, 12:10)
-- How AI Is Changing the Way People Create Videos (shattered.io, 12:08)
-- Praevis offers AI-powered accident reporting for truck drivers (Commercial Carrier Journal, 12:08)
-- ‘You can't close Pandora's box’: Incoming Nebraska state senator talks AI (Nebraska Public Media, 12:06)
-- What sets human consciousness apart from AI? - video (The Guardian, 12:03)
-- Three AI Search Blind Spots That Cost B2B Marketers a Place on the Shortlist (Demand Gen Report, 12:01)
-- US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies (Bloomberg, 12:00)
-- Legal Aid of North Carolina tests Microsoft AI tool after funding cuts (WUNC News, 12:00)
-- The race to build self-improving AI has an unconventional contender (MarketWatch, 12:00)
-- CES 2027 To Showcase Physical AI, From Robotaxis To AI Wearables (Investor's Business Daily, 12:00)
-- Teaching AI When Not to Trust Heart Scan Results (Technology Org, 12:00)
+- Anthropic Pulls Anti-Fraud Test Over Privacy Worries (PYMNTS.com, 20:39)
+- Who Owns What AI Generates? Reframing the “Ownership of Output” Conversation in Contracts for AI-Powered Software Services (JD Supra, 20:37)
+- Illinois Proposes AI Employment Notice Rules (Morgan Lewis, 20:37)
+- The AI risk in real estate is not aesthetics, it is accountability (HousingWire, 20:29)
+- AI-Assisted CT Measure of Body Composition Reflects Cardiorespiratory Fitness (TCTMD.com, 20:22)
+- Everli Opens Online Grocery Network to AI Agents (PYMNTS.com, 20:19)
+- Predictions 2027: AI goes on a crash diet, federal digital workers get badges and space becomes a construction site (Nextgov/FCW, 20:16)
+- Google Gemini models stolen in major AI code breach (AppleInsider, 20:13)
+- Hacker stole code from 2 of Google's Gemini AI models (CBS News, 20:13)
+- Wolters Kluwer acquires AgileMD to expand clinical AI (MobiHealthNews, 20:12)
+- ‘Godfather of AI’ warns AI has little incentive to ‘keep us around’ (KFOR, 20:04)
+- Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing (The Information, 20:02)
+- In 2027, the A.I. Race Moves to Intelligent Infrastructure (Observer, 20:01)
+- How 6 States Plan To Use AI For Medicaid Work Requirements (Word & Brown General Agency, 19:59)
+- Google is the latest victim of a cyberattack (The Washington Post, 19:59)
+- Sony notifies players their data may be used for AI training, months after changing privacy policy (The Record from Recorded Future News, 19:57)
+- Artificial Intelligence Bill and Cybercrime Amendment Bill to be laid in National Assembly next year (News Source Guyana, 19:48)
+- Visi Artificial Intelligence Inc. Approved for CSE Listing (TradingView, 19:47)
+- CSE Bulletin: New Listing - Visi Artificial Intelligence Inc. (VISI.U) (TradingView, 19:47)
+- 'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It (Crosswalk.com, 19:46)
 
 ## New AI methods: most upvoted papers on Hugging Face
 
-- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) (197 upvotes)
-- [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456) (95 upvotes)
-- [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://huggingface.co/papers/2612.34357) (59 upvotes)
-- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721) (45 upvotes)
-- [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://huggingface.co/papers/2612.37610) (31 upvotes)
-- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://huggingface.co/papers/2612.45387) (20 upvotes)
-- [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://huggingface.co/papers/2612.42213) (18 upvotes)
-- [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](https://huggingface.co/papers/2612.37545) (17 upvotes)
-- [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://huggingface.co/papers/2612.39241) (17 upvotes)
-- [Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech](https://huggingface.co/papers/2612.27098) (16 upvotes)
+- [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456) (96 upvotes)
+- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721) (61 upvotes)
+- [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://huggingface.co/papers/2612.34357) (60 upvotes)
+- [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://huggingface.co/papers/2612.37610) (33 upvotes)
+- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://huggingface.co/papers/2612.45387) (30 upvotes)
+- [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://huggingface.co/papers/2612.42213) (24 upvotes)
+- [Real-Time Computer Use Agents with Asymmetric Self-Play](https://huggingface.co/papers/2612.41976) (18 upvotes)
+- [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](https://huggingface.co/papers/2612.37545) (18 upvotes)
+- [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://huggingface.co/papers/2612.41334) (18 upvotes)
+- [FileMem: Remembering Personal Files at the Right Level of Detail](https://huggingface.co/papers/2612.42665) (17 upvotes)
 
 ## New AI tools and skills: GitHub repos created this week, most starred
 
-- [yetone/alma](https://github.com/yetone/alma): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (7947 stars)
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (4631 stars)
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator): 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ (3131 stars)
-- [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC): 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ (2917 stars)
-- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai): GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (1289 stars)
-- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. (1266 stars)
-- [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory): The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. (1007 stars)
-- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 (960 stars)
-- [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive): Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task (812 stars)
-- [EddizEge/nobody](https://github.com/EddizEge/nobody): A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. (772 stars)
+- [yetone/alma](https://github.com/yetone/alma): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (8026 stars)
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (4879 stars)
+- [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC): 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ (3072 stars)
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai): GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (2062 stars)
+- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. (1270 stars)
+- [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory): The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. (1131 stars)
+- [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive): Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task (967 stars)
+- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 (961 stars)
+- [EddizEge/nobody](https://github.com/EddizEge/nobody): A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. (908 stars)
+- [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee): The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. (707 stars)
 
 ## Trending AI models on Hugging Face
 
-- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (automatic-speech-recognition, 1401 likes)
-- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 1270 likes)
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2339 likes)
-- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 766 likes)
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 12232 likes)
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 3121 likes)
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 5508 likes)
-- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) (text-to-speech, 669 likes)
-- [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) (image-text-to-text, 558 likes)
-- [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) (image-text-to-text, 553 likes)
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (automatic-speech-recognition, 1794 likes)
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 1298 likes)
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 973 likes)
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2368 likes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 12265 likes)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 3149 likes)
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 5534 likes)
+- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) (text-to-speech, 718 likes)
+- [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) (image-text-to-text, 569 likes)
+- [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) (image-text-to-text, 657 likes)
 
 ## AI on Hacker News (last 24h)
 
 - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) (1890 points, 547 comments, [discussion](https://news.ycombinator.com/item?id=51086611))
 - [Time to DeClaude](https://de-claude.net/) (1818 points, 432 comments, [discussion](https://news.ycombinator.com/item?id=51093837))
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (1072 points, 748 comments, [discussion](https://news.ycombinator.com/item?id=51097445))
 - [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) (1014 points, 340 comments, [discussion](https://news.ycombinator.com/item?id=51093851))
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (796 points, 578 comments, [discussion](https://news.ycombinator.com/item?id=51097445))
+- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) (793 points, 352 comments, [discussion](https://news.ycombinator.com/item?id=51104148))
 - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) (709 points, 323 comments, [discussion](https://news.ycombinator.com/item?id=51093131))
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (652 points, 363 comments, [discussion](https://news.ycombinator.com/item?id=51102198))
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (588 points, 229 comments, [discussion](https://news.ycombinator.com/item?id=51101985))
 - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) (497 points, 95 comments, [discussion](https://news.ycombinator.com/item?id=51093899))
-- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) (385 points, 176 comments, [discussion](https://news.ycombinator.com/item?id=51086663))
-- [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/) (378 points, 190 comments, [discussion](https://news.ycombinator.com/item?id=51098769))
-- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) (201 points, 45 comments, [discussion](https://news.ycombinator.com/item?id=51086720))
-- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) (165 points, 26 comments, [discussion](https://news.ycombinator.com/item?id=51091536))
+- [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/) (448 points, 218 comments, [discussion](https://news.ycombinator.com/item?id=51098769))
 
 ---
 
