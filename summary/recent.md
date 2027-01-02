@@ -1,5 +1,124 @@
 Trend summaries for the last 7 day(s), newest first.
 
+# Trends for 2027-01-02 (UTC)
+
+1 snapshot, 01:15 to 01:15 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
+
+Source problems: US X (trends24) US failed 1/1; US Reddit failed 1/1; EU X (trends24) ES failed 1/1; EU X (trends24) GB failed 1/1; EU X (trends24) DE failed 1/1; EU X (trends24) IT failed 1/1; EU X (trends24) FR failed 1/1; WW Reddit failed 1/1.
+
+## Top 5: United States
+
+| # | Topic | Hours | First seen | Platforms | Countries | Context |
+|---|---|---|---|---|---|---|
+| 1 | amber alert | 1 | 01:15 | google | US | [Movers Saw an Amber Alert, Then Spotted the Missing 3-Year-Old Walk Into a Store With a Woman. They Blocked Her Car, and Police Arrived About 90 Seconds Later](https://www.newsbreak.com/parent-diaries-322697111/5103085766146-movers-saw-an-amber-alert-then-spotted-the-missing-3-year-old-walk-into-a-store-with-a-woman-they-blocked-her-car-and-police-arrived-about-90-seconds-later) |
+| 2 | brentson buckner | 1 | 01:15 | google | US | [Brentson Buckner headed back to Clemson](https://www.on3.com/sites/tiger-illustrated/news/brentson-buckner-headed-back-to-clemson/) |
+| 3 | jalen duren | 1 | 01:15 | google | US | [Pistons center Jalen Duren returns from injury vs. Pelicans](https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans) |
+| 4 | ro khanna | 1 | 01:15 | google | US | [Democrats Rewrite Plans for New Congress After Cuba Attack](https://www.wsj.com/politics/democrats-rewrite-plans-for-new-congress-after-cuba-attack-756b3469) |
+| 5 | irgc | 1 | 01:15 | google | US | [Iran fails to plug the Strait of Hormuz](https://www.economist.com/the-world-in-brief/2027/01/01/fc289e84-44bf-49d9-b1c1-5f4df47c53f7) |
+
+## Top 5: Europe
+
+| # | Topic | Hours | First seen | Platforms | Countries | Context |
+|---|---|---|---|---|---|---|
+| 1 | cnn | 1 | 01:15 | google | FR, IT, ES | [Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More](https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882) |
+| 2 | aaron taylor-johnson | 1 | 01:15 | google, wiki | DE | [‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’](https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/) |
+| 3 | aljazeera | 1 | 01:15 | google | GB, DE | [Al Jazeera network banned from operating in Pakistan](https://www.bbc.co.uk/news/articles/cqz00rxr929lo) |
+| 4 | flightradar24 | 1 | 01:15 | google | GB, DE | [Aviation bill stemming from 2025 midair crash over Potomac River signed into law](https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law) |
+| 5 | bbc news | 1 | 01:15 | google | DE, IT | [Teen dies after car carrying seven people crashes in Warwickshire](https://www.bbc.com/news/articles/cvzeeln1w4x8o) |
+
+## Top 5: China
+
+| # | Topic | Hours | First seen | Platforms | Countries | Context |
+|---|---|---|---|---|---|---|
+| 1 | 美国对伊朗发动新一轮大规模空袭 | 1 | 01:15 | baidu |  |  |
+| 2 | 伊朗最高领袖位于马什哈德的地堡遭袭 | 1 | 01:15 | baidu |  |  |
+| 3 | 每一步都凝结着大家辛勤的付出 | 1 | 01:15 | baidu |  |  |
+| 4 | 伊朗军方：已开始反击美以军事袭击 | 1 | 01:15 | baidu |  |  |
+| 5 | 直击美以对伊朗联合军事行动 | 1 | 01:15 | baidu |  |  |
+
+## Top 5: Global
+
+| # | Topic | Hours | First seen | Platforms | Countries | Context |
+|---|---|---|---|---|---|---|
+| 1 | Mary Bell | 1 | 01:15 | wiki |  |  |
+| 2 | New Year's Eve | 1 | 01:15 | wiki |  |  |
+| 3 | Peter Walker (actor) | 1 | 01:15 | wiki |  |  |
+| 4 | Linford Christie | 1 | 01:15 | wiki |  |  |
+| 5 | Avengers: Doomsday | 1 | 01:15 | wiki |  |  |
+
+# AI focus
+
+## AI topics in the trend lists (any region, any rank)
+
+- None today.
+
+## AI news today (searches: ai, artificial intelligence, superintelligence)
+
+- China’s Draft AI Law Would Let Beijing Order Dangerous Models Destroyed (Gizmodo, 01:08)
+- Thinking AI Is a Person Isn’t Just Weird—It’s Risky (WSJ, 01:00)
+- Project Overview ‹ 12 Predictions for AI 2027 (MIT Media Lab, 00:59)
+- New York begins regulating AI as of today. RAISE Act. (Bullying Sin Fronteras, 00:56)
+- AI regulation battle could reshape US tech markets in 2027 (The American Bazaar, 00:54)
+- AI Industry PR Crisis 2027: 2 Pledges, 0 Figures (shattered.io, 00:50)
+- New artificial intelligence laws go into effect (Yahoo, 00:29)
+- US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones (The Defense Post, 00:14)
+- AI at work: Perceived productivity gains and expectations in the euro area (CEPR, 00:10)
+- China Proposes Law To Keep Artificial Intelligence Under Human Control (Sarawak Tribune, 00:09)
+
+## New AI methods: most upvoted papers on Hugging Face
+
+- [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://huggingface.co/papers/2612.47164) (119 upvotes)
+- [SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821) (82 upvotes)
+- [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://huggingface.co/papers/2612.48633) (46 upvotes)
+- [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://huggingface.co/papers/2612.51192) (33 upvotes)
+- [MetaEnv: Learning to Build an Agent-Native World](https://huggingface.co/papers/2612.39189) (27 upvotes)
+- [R-DiT: Recursive Diffusion Transformers](https://huggingface.co/papers/2612.48479) (27 upvotes)
+- [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://huggingface.co/papers/2612.49973) (22 upvotes)
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://huggingface.co/papers/2612.44359) (22 upvotes)
+- [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://huggingface.co/papers/2612.51119) (20 upvotes)
+- [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://huggingface.co/papers/2612.47935) (13 upvotes)
+
+## New AI tools and skills: GitHub repos created this week, most starred
+
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels): Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. (5297 stars)
+- [colombo-77/Trapman](https://github.com/colombo-77/Trapman): Endless honeypot maze for AI attack agents (2441 stars)
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai): GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (2175 stars)
+- [anomalyco/bleed](https://github.com/anomalyco/bleed): A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. (2103 stars)
+- [EddizEge/nobody](https://github.com/EddizEge/nobody): A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. (1302 stars)
+- [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x): Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required. (1205 stars)
+- [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md): LOG IN, TURN ON, FREAK OUT (1159 stars)
+- [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard): A Claude skill that turns a vibecoded dashboard into one that looks designed. (1159 stars)
+- [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review): Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/ (979 stars)
+- [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison): Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. (857 stars)
+
+## Trending AI models on Hugging Face
+
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) (automatic-speech-recognition, 4225 likes)
+- [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) (any-to-any, 1087 likes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 12858 likes)
+- [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) (text-to-video, 756 likes)
+- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) (text-to-speech, 1102 likes)
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 1299 likes)
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (image-text-to-text, 5544 likes)
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2683 likes)
+- [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) (image-to-video, 18462 likes)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 3374 likes)
+
+## AI on Hacker News (last 24h)
+
+- [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) (431 points, 384 comments, [discussion](https://news.ycombinator.com/item?id=51147543))
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) (416 points, 274 comments, [discussion](https://news.ycombinator.com/item?id=51145835))
+- [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) (398 points, 838 comments, [discussion](https://news.ycombinator.com/item?id=51146328))
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) (283 points, 177 comments, [discussion](https://news.ycombinator.com/item?id=51147905))
+- [SpaceX takes ownership of all inputs to Grok](https://twitter.com/Senerman/status/2138786177440219534) (267 points, 85 comments, [discussion](https://news.ycombinator.com/item?id=51149357))
+- [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) (254 points, 93 comments, [discussion](https://news.ycombinator.com/item?id=51148557))
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) (222 points, 229 comments, [discussion](https://news.ycombinator.com/item?id=51147014))
+- [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are) (194 points, 49 comments, [discussion](https://news.ycombinator.com/item?id=51141318))
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) (127 points, 25 comments, [discussion](https://news.ycombinator.com/item?id=51152038))
+- [Crusader Kings III and AI Use](https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/) (100 points, 144 comments, [discussion](https://news.ycombinator.com/item?id=51148392))
+
+---
+
 # Trends for 2027-01-01 (UTC)
 
 3 snapshots, 02:49 to 19:59 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
@@ -794,134 +913,3 @@ Source problems: US X (trends24) US failed 4/4; US Reddit failed 4/4; EU X (tren
 - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) (179 points, 191 comments, [discussion](https://news.ycombinator.com/item?id=51058031))
 - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (149 points, 175 comments, [discussion](https://news.ycombinator.com/item?id=51074534))
 - [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) (134 points, 73 comments, [discussion](https://news.ycombinator.com/item?id=51068225))
-
----
-
-# Trends for 2026-12-26 (UTC)
-
-4 snapshots, 02:24 to 20:57 UTC. "Hours" = how many hourly snapshots the topic appeared in. Platforms: x, google, baidu, news, reddit, wiki, hn.
-
-Source problems: US X (trends24) US failed 4/4; US Reddit failed 4/4; EU X (trends24) DE failed 4/4; EU X (trends24) IT failed 4/4; EU X (trends24) ES failed 4/4; EU X (trends24) FR failed 4/4; EU X (trends24) GB failed 4/4; WW Reddit failed 4/4; GitHub failed 1/4.
-
-## Top 5: United States
-
-| # | Topic | Hours | First seen | Platforms | Countries | Context |
-|---|---|---|---|---|---|---|
-| 1 | anthropic ai biology hypotheses criticism | 1 | 16:29 | google | US | [Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain "Obvious Biological and Chemical Constraints That Claude Has Overlooked"](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) |
-| 2 | cam skattebo | 1 | 02:24 | google | US | [Lions must stop 'bowling ball' Cam Skattebo to beat New York Giants](https://www.charlotteobserver.com/sports/article318715182.html) |
-| 3 | mixon | 1 | 02:24 | google | US | [Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams](https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams) |
-| 4 | peso mexicano | 1 | 02:24 | google | US | [Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos](https://www.dallasnews.com/espanol/al-dia/mexico/article/precio-dolar-mexico-hoy-viernes-25-diciembre-2026-22597332.php) |
-| 5 | robotaxi | 1 | 02:24 | google | US | [Get-a-Waymo 2: S.F. burglary suspects used a robotaxi to flee — again](https://www.sfchronicle.com/crime/article/waymo-getaway-car-sf-burglary-suspects-22586439.php) |
-
-## Top 5: Europe
-
-| # | Topic | Hours | First seen | Platforms | Countries | Context |
-|---|---|---|---|---|---|---|
-| 1 | timberwolves – thunder | 1 | 02:24 | google | DE, FR, IT, ES | [NBA: Oklahoma City Thunder at Minnesota Timberwolves](https://www.reutersconnect.com/item/nba-oklahoma-city-thunder-at-minnesota-timberwolves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE4Nzg) |
-| 2 | aus vs nz | 1 | 02:24 | google | DE, FR, IT | [MCG could be a defining Test for New Zealand, and Australia](https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204) |
-| 3 | hawks – hornets | 1 | 20:57 | google | DE, FR, ES | [Live/fREE*** Hawks VS Hornets Live Free Today NBA Game](https://steady.page/en/2cc6967c-aa7f-4618-8466-cf58c5d64d0e/posts/e76182e9-4f06-449d-addf-93ef6cbf788f/) |
-| 4 | elizabeth debicki | 1 | 02:24 | google, wiki | ES | [Elizabeth Debicki stars as Karen Crosby, a talent agent wooed by Brad Pitt's title ex-stuntman in "The Further Mis-Adventures of Cliff Booth."](https://www.galvnews.com/news_reuters/nation/elizabeth-debicki-stars-as-karen-crosby-a-talent-agent-wooed-by-brad-pitts-title-ex/image_5dc983ec-bfbe-5fff-aeda-e8ac8ecc4356.html) |
-| 5 | werwulf | 1 | 02:24 | google, wiki | ES | [His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.](https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html) |
-
-## Top 5: China
-
-| # | Topic | Hours | First seen | Platforms | Countries | Context |
-|---|---|---|---|---|---|---|
-| 1 | 多家中国公司出手抵制Anthropic | 2 | 16:29 | baidu |  |  |
-| 2 | 4架无人机抬棺 官方最新回应 | 3 | 10:14 | baidu |  |  |
-| 3 | 安徽铜陵6人吃毒狗死亡系谣言 | 3 | 10:14 | baidu |  |  |
-| 4 | 2027年日历和2021年一模一样 | 2 | 16:29 | baidu |  |  |
-| 5 | 30项硬举措！护航民营经济再出招 | 2 | 16:29 | baidu |  |  |
-
-## Top 5: Global
-
-| # | Topic | Hours | First seen | Platforms | Countries | Context |
-|---|---|---|---|---|---|---|
-| 1 | King (2026 film) | 4 | 02:24 | wiki |  |  |
-| 2 | The Further Mis-Adventures of Cliff Booth | 4 | 02:24 | wiki |  |  |
-| 3 | Werwulf | 4 | 02:24 | wiki |  |  |
-| 4 | Cédric Doumbé | 4 | 02:24 | wiki |  |  |
-| 5 | Macaulay Culkin | 4 | 02:24 | wiki |  |  |
-
-# AI focus
-
-## AI topics in the trend lists (any region, any rank)
-
-- 多家中国公司出手抵制Anthropic (China, 2h, matched: anthropic)
-- anthropic ai biology hypotheses criticism (United States, 1h, matched: ai, anthropic, claude): [Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain "Obvious Biological and Chemical Constraints That Claude Has Overlooked"](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings)
-- civilisation ia (Europe, 1h, matched: anthropic): [Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine](https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224)
-
-## AI news today (searches: ai, artificial intelligence, superintelligence)
-
-- Was this the last year of the last era? (Deccan Herald, 20:33)
-- Hermes Agent: Persistent AI Employee by Nous Research (Briefs Finance, 20:08)
-- “Cartoonist” Bemoans Inability to Copyright AI Generated Images (The Daily Cartoonist, 19:58)
-- Dutch court bans Meta smart glasses as privacy concerns grow worldwide (Scripps News, 19:58)
-- Superintelligence-1, a 72.9M Open Model, Claims 18.95% on GSM8K (Emergent, 19:51)
-- Deezer Activates AI Music Filter as AI-Generated Uploads Near 90,000 a Day (eCoustics, 19:31)
-- AI Safety Measures Workarounds Reported (App Developer Magazine, 19:30)
-- U.Va. to offer new AI tools in spring semester, students and faculty share their approval (The Cavalier Daily, 19:30)
-- Joy Reid Argues With AI Bot Claiming Trump Won 2020 Election: ‘You’re Supposed to Be Super Intelligence’ (Mediaite, 19:16)
-- Can the US block China’s access to AI chips? (Al Jazeera, 19:06)
-- North Texas veterans with vision loss turn to free AI glasses (Dallas News, 19:05)
-- Texas resumed AI data centre approvals 13 days after Abbott lost (The Next Web, 19:03)
-- 2026 was supposed to be the year AI changed everything — but these 5 spectacular failures tell a very different story (TechRadar, 19:00)
-- King Charles warns AI must not eclipse humanity in Christmas message (Denver Gazette, 18:59)
-- Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system (Tampa Bay Times, 18:50)
-- PaperCut Again: AI Exploit Chains and the Offline-Until-Patched Decision (Cloud Security Alliance (CSA), 18:33)
-- AI slop (PPC Land, 18:27)
-- Guardian's Porter: 4% of Firms Use AI Fully, 64% Change Nothing (AI Weekly, 18:25)
-- Canva Survey: 74% Lose Interest in Overly AI-Made Brands (AI Weekly, 18:25)
-- Guardian: AI Is Advancing Fast but Real-World Adoption Still Lags the Hype (AI Weekly, 18:25)
-
-## New AI methods: most upvoted papers on Hugging Face
-
-- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) (180 upvotes)
-- [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) (142 upvotes)
-- [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM](https://huggingface.co/papers/2612.32186) (76 upvotes)
-- [Omni-Agent: Harnessing Agents for Any Modality](https://huggingface.co/papers/2612.35524) (65 upvotes)
-- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://huggingface.co/papers/2612.31967) (59 upvotes)
-- [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://huggingface.co/papers/2612.39353) (48 upvotes)
-- [WorldVerse: Any Views To Compose, One World To Traverse](https://huggingface.co/papers/2612.39578) (37 upvotes)
-- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://huggingface.co/papers/2612.41368) (34 upvotes)
-- [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443) (32 upvotes)
-- [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897) (32 upvotes)
-
-## New AI tools and skills: GitHub repos created this week, most starred
-
-- [yetone/alma](https://github.com/yetone/alma): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (6110 stars)
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter): Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com (1951 stars)
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (1893 stars)
-- [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak): Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 (1589 stars)
-- [pingdotgg/t3os](https://github.com/pingdotgg/t3os): An OS for your agents. Pretty sloppy. Early alpha. Be careful. (1283 stars)
-- [qybaihe/skyphone](https://github.com/qybaihe/skyphone): Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. (1220 stars)
-- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. (1216 stars)
-- [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest): AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 (1194 stars)
-- [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol): A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. (1069 stars)
-- [LEXUGE/robotic](https://github.com/LEXUGE/robotic): Block known Anthropic source networks (891 stars)
-
-## Trending AI models on Hugging Face
-
-- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (image-text-to-text, 2008 likes)
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (image-text-to-text, 2830 likes)
-- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) (text-generation, 927 likes)
-- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (image-text-to-text, 11804 likes)
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (image-text-to-text, 5184 likes)
-- [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) (text-generation, 1130 likes)
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) (image-text-to-text, 1002 likes)
-- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) (text-generation, 513 likes)
-- [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) (image-text-to-text, 1157 likes)
-- [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) (image-text-to-text, 506 likes)
-
-## AI on Hacker News (last 24h)
-
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (519 points, 209 comments, [discussion](https://news.ycombinator.com/item?id=51062875))
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) (437 points, 276 comments, [discussion](https://news.ycombinator.com/item?id=51053188))
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) (310 points, 212 comments, [discussion](https://news.ycombinator.com/item?id=51050528))
-- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) (241 points, 167 comments, [discussion](https://news.ycombinator.com/item?id=51054983))
-- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) (234 points, 131 comments, [discussion](https://news.ycombinator.com/item?id=51062008))
-- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) (189 points, 114 comments, [discussion](https://news.ycombinator.com/item?id=51062125))
-- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) (146 points, 170 comments, [discussion](https://news.ycombinator.com/item?id=51058031))
-- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (103 points, 101 comments, [discussion](https://news.ycombinator.com/item?id=51063812))
-- [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) (91 points, 104 comments, [discussion](https://news.ycombinator.com/item?id=51056347))
-- [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) (78 points, 8 comments, [discussion](https://news.ycombinator.com/item?id=51051727))
